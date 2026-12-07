@@ -47,6 +47,31 @@ Click on a supplier to see:
 2. Click **Delete**.
 3. Confirm the deletion.
 
+A supplier linked to a purchase order cannot be deleted, protecting the purchase history.
+
 <Callout title="Tip">
 Set up your suppliers before creating purchase orders, so you can pick them quickly when restocking.
 </Callout>
+## Supplier Account
+
+The supplier account requires both Suppliers and Advanced Supplier Accounts in your plan. Business Admins get supplier finance permissions by default. Other team members need supplier viewing and the relevant finance permissions for their assigned stores.
+
+Separate permissions control posting invoices, recording payments, correcting invoices and reversing payments. An initial payment requires permission for both invoice posting and payment recording. Ask your administrator to review your store access if an action is unavailable.
+
+Open a supplier's details and select **Account**. Review outstanding totals by currency, invoices and the statement. Use the store filter to focus on stores you are authorized to access. Currencies are shown separately; Cashvio does not convert or combine them. An invoice may be unpaid, partially paid, settled or overdue when a due date applies.
+
+### Record a Later Payment
+
+1. Open the invoice and select **Record payment**.
+2. Enter the amount already paid, payment date and method, and an optional reference.
+3. Review and save. The amount must be positive and no greater than the remaining balance. The payment date cannot be in the future.
+
+Payments record money already paid outside Cashvio. They do not transfer funds or take cash from the cashier.
+
+### Correct an Invoice or Reverse a Payment
+
+To correct a posted invoice, select **Correct invoice**, change its total, reference or due date, and enter a reason. The total cannot be lower than the payments remaining after any reversals. If the invoice has changed since you opened it, reload and review it before saving. The statement keeps the correction, reason and previous and new values.
+
+To correct an erroneous payment record, select **Reverse payment**, enter a reason and confirm. The full payment is reversed once, restoring the outstanding amount. The original payment and its reversal both remain in the statement. Neither action changes received quantities, receipt dates or historical stock costs.
+
+If your plan no longer includes either required feature, account access is hidden until eligibility returns. Recorded history remains in place and becomes available again to authorized users when access is restored.

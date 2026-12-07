@@ -87,3 +87,21 @@ On desktop, click **PO Number**, **Date**, **Status**, or **Total** to sort the 
 <Callout title="Tip">
 Use the [Low Stock](/docs/inventory/low-stock-alerts) alerts in the Inventory section to identify which products need restocking, then create a Purchase Order to order them from the appropriate [supplier](/docs/suppliers/managing-suppliers).
 </Callout>
+## Editing a Draft
+
+Draft editing requires both Suppliers and Advanced Supplier Accounts in your plan, plus permission to view and edit purchase orders for the store. Open a draft and select **Edit**. You can change the supplier, items, quantities, unit costs, tax, delivery fees, expected delivery date and notes. The store and order number stay the same. Review the recalculated total before saving.
+
+Only a draft with no received stock can be edited. If an approved order needs changes, create a new draft. If the order changed while you were editing, reload it and review the current details before saving again. Editing a draft does not move stock or create an invoice.
+
+## Recording a Supplier Invoice
+
+After all items have been received, choose **Record supplier invoice** from the receipt confirmation or the completed purchase order. This is a separate save from receiving stock. You can also use a previously completed order. Each completed order can have one supplier invoice; existing orders do not automatically create invoices or balances.
+
+1. Review the actual invoice total and confirm the store currency. The purchase order estimate is a suggestion, so replace it with the amount on the supplier invoice when needed.
+2. Enter the invoice date and, if available, the supplier invoice reference and due date. The invoice date cannot be in the future, and the due date cannot be earlier than the invoice date.
+3. If you already paid part or all of the invoice, enter the payment amount, date and method, and an optional reference. The payment date cannot be in the future. The amount cannot exceed the invoice total.
+4. Review and save. The invoice and any first payment are recorded together. If the save fails, the completed receipt and its stock remain recorded; review the message and try again.
+
+The invoice retains the currency confirmed at posting. A payment records money already paid outside Cashvio; it does not transfer money or take cash from the cashier. You can record later payments and review the balance in the [supplier account](/docs/suppliers/managing-suppliers#supplier-account). Partially received orders cannot be invoiced in this flow.
+
+If a response is lost, retry the same submission before changing its details. If the currency or order has changed, refresh and review the current information before trying again.
