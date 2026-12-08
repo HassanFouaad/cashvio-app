@@ -22,12 +22,8 @@ import {
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { MobileFooterNav } from "@/components/layout/mobile-footer-nav";
-import {
-  AnalyticsProvider,
-  AttributionTracker,
-  EngagementTracker,
-  MetaPixelProvider,
-} from "@/lib/analytics";
+import { MarketingAnalytics } from "@/lib/analytics/marketing-analytics";
+import { NEWSLETTER_ACTION_PATH } from "@/lib/analytics/newsletter-action-path";
 
 import "../globals.css";
 
@@ -256,8 +252,6 @@ export default async function LocaleLayout({
             __html: `(function(){try{var c=document.cookie.match(/(?:^|;\\s*)cv_theme=([^;]*)/);var t=c?decodeURIComponent(c[1]):localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.remove('dark')}}catch(e){/* Keep default dark */}})();`,
           }}
         />
-
-       
       </head>
       <body
         className={`min-h-screen flex flex-col bg-background text-foreground antialiased ${
@@ -271,10 +265,7 @@ export default async function LocaleLayout({
           <Footer locale={locale as Locale} />
           <MobileFooterNav />
         </NextIntlClientProvider>
-        <AnalyticsProvider />
-        <MetaPixelProvider />
-        <AttributionTracker />
-        <EngagementTracker />
+        <MarketingAnalytics />
 
         {/* Chatwoot is deferred until first interaction (or idle timeout) so it
             never competes with LCP/INP on landing pages. Core Web Vitals matter
@@ -284,9 +275,14 @@ export default async function LocaleLayout({
             __html: `
   window.chatwootSettings = ${chatwootSettings};
   (function(d){
+    if (${NEWSLETTER_ACTION_PATH}.test(window.location.pathname)) return;
     var loaded = false;
     var events = ['pointerdown','keydown','touchstart','scroll'];
     function loadChatwoot(){
+      if (${NEWSLETTER_ACTION_PATH}.test(window.location.pathname)) {
+        events.forEach(function(e){ window.removeEventListener(e, loadChatwoot); });
+        return;
+      }
       if (loaded) return;
       loaded = true;
       events.forEach(function(e){ window.removeEventListener(e, loadChatwoot); });

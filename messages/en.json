@@ -333,9 +333,27 @@
       "placeholder": "Your email",
       "submit": "Subscribe",
       "submitting": "Subscribing…",
-      "success": "You're in: we'll keep you posted.",
-      "error": "Please enter a valid email and try again."
+      "pending": "Check your inbox for a confirmation link if this address is eligible. You'll only subscribe after confirming.",
+      "invalid": "Enter a valid email address.",
+      "error": "We couldn't process your request. Try again in a moment."
     }
+  },
+  "newsletterPreferences": {
+    "confirm": {
+      "title": "Confirm your newsletter subscription",
+      "description": "Choose Confirm subscription to receive product updates and shop tips.",
+      "action": "Confirm subscription",
+      "success": "Your newsletter subscription is confirmed."
+    },
+    "unsubscribe": {
+      "title": "Unsubscribe from the newsletter",
+      "description": "Choose Unsubscribe to stop newsletter emails. This won't affect account or support messages.",
+      "action": "Unsubscribe",
+      "success": "We've processed your unsubscribe request."
+    },
+    "submitting": "Submitting…",
+    "invalid": "This link is invalid, expired, or already used. You can request a new confirmation link below.",
+    "error": "We couldn't process your request. Try again in a moment."
   },
   "home": {
     "hero": {
