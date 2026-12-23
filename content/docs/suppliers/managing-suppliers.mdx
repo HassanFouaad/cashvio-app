@@ -9,7 +9,7 @@ A **supplier** (also called a vendor) is a company or person you buy products fr
 
 ## Adding a Supplier
 
-1. Go to **Inventory > Suppliers** (a tab in the Inventory section), or use the supplier picker when creating a purchase order.
+1. Go to **Inventory > Suppliers**. If you see **Suppliers** in the main menu, open it directly. You can also use the supplier picker when creating a purchase order.
 2. Click **Add supplier**.
 3. Fill in the details:
 
@@ -24,7 +24,15 @@ A **supplier** (also called a vendor) is a company or person you buy products fr
 
 ## Viewing Your Suppliers
 
-The **Suppliers** page shows a list of all suppliers with their name, email, and phone. Search by **name, email, or phone** to find a supplier.
+Open **Inventory > Suppliers** or choose **Suppliers** directly if it appears in your menu. Search the **Supplier directory** by **name, email, or phone**. You can also add, edit, or delete suppliers here if your role allows it.
+
+## Open Supplier Invoices
+
+On **Home**, choose **View open invoices**, or select **Open invoices** in the supplier directory. The list shows posted invoices with a balance left to pay. It covers stores where you can view both suppliers and supplier accounts. Your business needs Suppliers and Advanced Supplier Accounts enabled.
+
+Invoices are sorted by due date, earliest first, then invoice date, with invoices that have no due date last. An invoice is overdue when its due date is before today in Cairo. Turn on **Overdue only** to show just overdue invoices.
+
+Select the supplier name to open the supplier account. If the invoice is linked to a purchase order and you can view that order, a link opens it; otherwise, no order link appears. Use the back arrow to return to the same list, page, and filter. This list is for viewing only. Record payments, correct invoices, and reverse payments from the **Supplier invoice** panel on the purchase order, where your permissions allow. Select **Supplier directory** to return to the full supplier list.
 
 ## Supplier Details
 
@@ -54,20 +62,21 @@ The supplier account requires both Suppliers and Advanced Supplier Accounts in y
 
 Separate permissions control posting invoices, recording payments, correcting invoices and reversing payments. An initial payment requires permission for both invoice posting and payment recording. Ask your administrator to review your store access if an action is unavailable.
 
-Open a supplier's details and go to **Supplier account**. Check the outstanding balance by currency. Open **Invoices** to review bills and their payment status, or **Statement** to review activity. The **Store** filter narrows the records to a store you can access. If the account has records in more than one currency, use **Currency** to filter the list. Cashvio shows balances separately for each currency.
+Open a supplier's details and go to **Supplier account**. It is read-only: check the outstanding balance by currency, open **Invoices** to review bills and their payment status, or **Statement** to review activity. The **Store** filter narrows the records to a store you can access. If the account has records in more than one currency, use **Currency** to filter the list. Cashvio shows balances separately for each currency. To record a payment, correct an invoice or reverse a payment, open the purchase order and use the **Supplier invoice** panel. Only actions allowed by your permissions appear.
 
 ### Record a Later Payment
 
-1. Open the invoice and select **Record payment**.
-2. Enter the amount already paid, payment date and method, and an optional reference.
-3. Review and save. The amount must be positive and no greater than the remaining balance. The payment date cannot be in the future.
+1. Open the purchase order and go to the **Supplier invoice** panel.
+2. Select **Record payment** when available for your permissions.
+3. Enter the amount already paid, payment date and method, and an optional reference.
+4. Review and save. The amount must be positive and no greater than the remaining balance. The payment date cannot be in the future.
 
 Payments record money already paid outside Cashvio. They do not transfer funds or take cash from the cashier.
 
 ### Correct an Invoice or Reverse a Payment
 
-To correct a posted invoice, select **Correct invoice**, change its total, reference or due date, and enter a reason. The total cannot be lower than the payments remaining after any reversals. If the invoice has changed since you opened it, reload and review it before saving. The statement keeps the correction, reason and previous and new values.
+To correct a posted invoice, open the purchase order, go to the **Supplier invoice** panel, and select **Correct invoice**. Change its total, reference or due date, and enter a reason. The total cannot be lower than the payments remaining after any reversals. If the invoice has changed since you opened it, reload and review it before saving. The statement keeps the correction, reason and previous and new values.
 
-To correct an erroneous payment record, select **Reverse payment**, enter a reason and confirm. The full payment is reversed once, restoring the outstanding amount. The original payment and its reversal both remain in the statement. Neither action changes received quantities, receipt dates or historical stock costs.
+To correct an erroneous payment record, select **Reverse payment** in the **Supplier invoice** panel, enter a reason and confirm. The full payment is reversed once, restoring the outstanding amount. The original payment and its reversal both remain in the statement. Neither action changes received quantities, receipt dates or historical stock costs.
 
 If your plan no longer includes either required feature, account access is hidden until eligibility returns. Recorded history remains in place and becomes available again to authorized users when access is restored.
